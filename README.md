@@ -2,7 +2,9 @@
 
 **Instant macOS control for any model in OpenCode.**
 
-A server plugin for [OpenCode](https://opencode.ai) (Desktop and TUI) that connects the [deepfall](../deepfall) screen agent to every session. Whichever model you use — DeepSeek, Claude, GPT, Qwen, a local model — it gets macOS control the moment the plugin loads, with **no restart**: OpenCode reloads config and plugins live.
+> Inspired by [Freefall](https://github.com/walidboulanouar/freefall) by [Boulanouar Walid](https://github.com/walidboulanouar) — the original macOS voice + screen agent whose command-grammar streaming loop started this whole idea. Freefall is MIT-licensed; this project is independent and not affiliated with it. See [Credits](#credits).
+
+A server plugin for [OpenCode](https://opencode.ai) (Desktop and TUI) that connects the [deepfall](https://github.com/alien177122/deepfall) screen agent to every session. Whichever model you use — DeepSeek, Claude, GPT, Qwen, a local model — it gets macOS control the moment the plugin loads, with **no restart**: OpenCode reloads config and plugins live.
 
 ## What you get
 
@@ -142,6 +144,11 @@ node --test test/runner.test.ts     # Node 22.6+ (runs TypeScript natively)
 ```
 
 Live reload: OpenCode watches `~/.config/opencode/plugins/deepfall` (a symlink to this checkout) and reloads the plugin when `index.ts` or `runner.ts` changes — no restart, no command.
+
+## Credits
+
+- **Freefall** — [Boulanouar Walid](https://github.com/walidboulanouar) ([github.com/walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)): the original macOS voice + screen agent, its one-line command grammar and the streaming «plan → act → check» loop. deepfall and opencode-deepfall are independent reworks of that idea on DeepSeek, Cloudflare, Hugging Face and OpenCode; no affiliation or endorsement is implied.
+- **deepfall engine** — [Степан Гордиенко / alien177122](https://github.com/alien177122/deepfall): DeepSeek planner, Cloudflare Clef / Hugging Face decision layer, safety corpus and goal verification.
 
 ## License
 
